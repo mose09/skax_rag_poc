@@ -1,0 +1,17 @@
+{
+  "pptx": "documents/ui_design/KONEPS_COT_UI설계서_공통기술(이용자관리)_v0.986.pptx",
+  "poc1_md_dir": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/",
+  "provider": "azure_openai",
+  "model": "gpt-4o",
+  "created_at": "2026-04-02T20:57:14.065548",
+  "total_screens": 155,
+  "success": 153,
+  "failed": 2,
+  "skipped": 0,
+  "tokens": {
+    "calls": 155,
+    "total_input": 207390,
+    "total_output": 69279,
+    "total_tokens": 276669
+  }
+}

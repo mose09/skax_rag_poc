@@ -1,0 +1,9 @@
+{
+  "doc_type": "ui_design",
+  "label": "gpt4o_v1",
+  "provider": "azure_openai",
+  "model": "gpt-4o",
+  "created_at": "2026-04-01T20:16:02.602349",
+  "pattern_file": "experiments/ui_design/patterns/gpt4o_v1.md",
+  "char_count": 1293
+}

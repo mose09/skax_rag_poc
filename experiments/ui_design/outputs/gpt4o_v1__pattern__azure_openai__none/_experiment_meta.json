@@ -1,0 +1,796 @@
+{
+  "experiment_id": "gpt4o_v1__pattern__azure_openai__none",
+  "doc_type": "ui_design",
+  "pattern_label": "gpt4o_v1",
+  "mode": "pattern",
+  "provider": "azure_openai",
+  "model": "none",
+  "created_at": "2026-04-01T20:37:56.031575",
+  "files": [
+    {
+      "file_name": "KONEPS_COT_UI설계서_공통기술(이용자관리)_v0.986.pptx",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/KONEPS_COT_UI설계서_공통기술(이용자관리)_v0.986.md",
+      "char_count": 367535
+    },
+    {
+      "file_name": "_index.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/_index.md",
+      "char_count": 781
+    },
+    {
+      "file_name": "UI-FUUAAA-010M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUAAA-010M.md",
+      "char_count": 1612
+    },
+    {
+      "file_name": "UI-FUUAAA-020M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUAAA-020M.md",
+      "char_count": 1956
+    },
+    {
+      "file_name": "UI-FUUAAA-010P01.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUAAA-010P01.md",
+      "char_count": 1090
+    },
+    {
+      "file_name": "UI-FUUAAA-030M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUAAA-030M.md",
+      "char_count": 1543
+    },
+    {
+      "file_name": "UI-FUUAAA-040M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUAAA-040M.md",
+      "char_count": 3374
+    },
+    {
+      "file_name": "UI-FUUABA-010M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUABA-010M.md",
+      "char_count": 1608
+    },
+    {
+      "file_name": "UI-FUUABA-020M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUABA-020M.md",
+      "char_count": 3730
+    },
+    {
+      "file_name": "UI-FUUFEA-160P01.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUFEA-160P01.md",
+      "char_count": 665
+    },
+    {
+      "file_name": "UI-FUUABA-020P01.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUABA-020P01.md",
+      "char_count": 1491
+    },
+    {
+      "file_name": "UI-FUUBAA-010M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBAA-010M.md",
+      "char_count": 2446
+    },
+    {
+      "file_name": "UI-FUUBAA-020M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBAA-020M.md",
+      "char_count": 7658
+    },
+    {
+      "file_name": "UI-FUUBAA-020P01.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBAA-020P01.md",
+      "char_count": 2458
+    },
+    {
+      "file_name": "UI-FUUBAA-020P02.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBAA-020P02.md",
+      "char_count": 851
+    },
+    {
+      "file_name": "UI-FUUBAA-020P03.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBAA-020P03.md",
+      "char_count": 735
+    },
+    {
+      "file_name": "UI-FUUBAA-020P04.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBAA-020P04.md",
+      "char_count": 992
+    },
+    {
+      "file_name": "UI-FUUBAA-020P05.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBAA-020P05.md",
+      "char_count": 673
+    },
+    {
+      "file_name": "UI-FUUBAA-020P06.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBAA-020P06.md",
+      "char_count": 1077
+    },
+    {
+      "file_name": "UI-FUUBAA-030M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBAA-030M.md",
+      "char_count": 1356
+    },
+    {
+      "file_name": "UI-FUUBAA-040M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBAA-040M.md",
+      "char_count": 1044
+    },
+    {
+      "file_name": "UI-FUUBAA-060M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBAA-060M.md",
+      "char_count": 1469
+    },
+    {
+      "file_name": "UI-FUUBAA-050M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBAA-050M.md",
+      "char_count": 1525
+    },
+    {
+      "file_name": "UI-FUUBAA-070M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBAA-070M.md",
+      "char_count": 2799
+    },
+    {
+      "file_name": "UI-FUUBBA-010M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBBA-010M.md",
+      "char_count": 4478
+    },
+    {
+      "file_name": "UI-FUUBBA-020M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBBA-020M.md",
+      "char_count": 1609
+    },
+    {
+      "file_name": "UI-FUUBBA-030M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBBA-030M.md",
+      "char_count": 1540
+    },
+    {
+      "file_name": "UI-FUUBCA-010P15.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010P15.md",
+      "char_count": 1402
+    },
+    {
+      "file_name": "UI-FUUBCA-010M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010M.md",
+      "char_count": 4305
+    },
+    {
+      "file_name": "UI-FUUBCA-010T01.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010T01.md",
+      "char_count": 1711
+    },
+    {
+      "file_name": "UI-FUUBCA-010P10.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010P10.md",
+      "char_count": 2101
+    },
+    {
+      "file_name": "UI-FUUBCA-010T02.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010T02.md",
+      "char_count": 1960
+    },
+    {
+      "file_name": "UI-FUUBCA-010T03.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010T03.md",
+      "char_count": 1864
+    },
+    {
+      "file_name": "UI-FUUBCA-010T04.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010T04.md",
+      "char_count": 817
+    },
+    {
+      "file_name": "UI-FUUBCA-010T05.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010T05.md",
+      "char_count": 1226
+    },
+    {
+      "file_name": "UI-FUUBCA-010T06.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010T06.md",
+      "char_count": 825
+    },
+    {
+      "file_name": "UI-FUUBCA-010P25.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010P25.md",
+      "char_count": 1769
+    },
+    {
+      "file_name": "UI-FUUBCA-010T07.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010T07.md",
+      "char_count": 1769
+    },
+    {
+      "file_name": "UI-FUUBCA-010T08.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010T08.md",
+      "char_count": 3292
+    },
+    {
+      "file_name": "UI-FUUBCA-010T09.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010T09.md",
+      "char_count": 1631
+    },
+    {
+      "file_name": "UI-FUUBCA-010T10.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010T10.md",
+      "char_count": 1408
+    },
+    {
+      "file_name": "UI-FUUBCA-010P24.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010P24.md",
+      "char_count": 1498
+    },
+    {
+      "file_name": "UI-FUUBCA-010T11.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010T11.md",
+      "char_count": 1218
+    },
+    {
+      "file_name": "UI-FUUBCA-010T12.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010T12.md",
+      "char_count": 1428
+    },
+    {
+      "file_name": "UI-FUUBCA-010P11.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010P11.md",
+      "char_count": 1522
+    },
+    {
+      "file_name": "UI-FUUBCA-010T13.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010T13.md",
+      "char_count": 2223
+    },
+    {
+      "file_name": "UI-FUUBCA-010P08.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010P08.md",
+      "char_count": 1628
+    },
+    {
+      "file_name": "UI-FUUBCA-010T14.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010T14.md",
+      "char_count": 1047
+    },
+    {
+      "file_name": "UI-FUUBDA-050P06.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBDA-050P06.md",
+      "char_count": 282
+    },
+    {
+      "file_name": "UI-FUUBCA-010T15.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010T15.md",
+      "char_count": 1002
+    },
+    {
+      "file_name": "UI-FUUBCA-010T16.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010T16.md",
+      "char_count": 1132
+    },
+    {
+      "file_name": "UI-FUUBCA-010P01.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010P01.md",
+      "char_count": 677
+    },
+    {
+      "file_name": "UI-FUUBCA-010P02.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010P02.md",
+      "char_count": 1496
+    },
+    {
+      "file_name": "UI-FUUBCA-010P03.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010P03.md",
+      "char_count": 1374
+    },
+    {
+      "file_name": "UI-FUUBCA-010P04.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010P04.md",
+      "char_count": 1289
+    },
+    {
+      "file_name": "UI-FUUBCA-010P06.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010P06.md",
+      "char_count": 870
+    },
+    {
+      "file_name": "UI-FUUBCA-010P07.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010P07.md",
+      "char_count": 785
+    },
+    {
+      "file_name": "UI-FUUBCA-010P09.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010P09.md",
+      "char_count": 978
+    },
+    {
+      "file_name": "UI-FUUFDA-160P01.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUFDA-160P01.md",
+      "char_count": 6641
+    },
+    {
+      "file_name": "UI-FUUBCA-010P12.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010P12.md",
+      "char_count": 1199
+    },
+    {
+      "file_name": "UI-FUUBCA-010P13.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010P13.md",
+      "char_count": 1129
+    },
+    {
+      "file_name": "UI-FUUBCA-010P14.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010P14.md",
+      "char_count": 2304
+    },
+    {
+      "file_name": "UI-FUUBCA-010P16.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010P16.md",
+      "char_count": 1801
+    },
+    {
+      "file_name": "UI-FUUBCA-010P17.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010P17.md",
+      "char_count": 1725
+    },
+    {
+      "file_name": "UI-FUUBCA-010P18.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010P18.md",
+      "char_count": 1017
+    },
+    {
+      "file_name": "UI-FUUBCA-010P19.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010P19.md",
+      "char_count": 1925
+    },
+    {
+      "file_name": "UI-FUUBCA-010P20.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010P20.md",
+      "char_count": 1627
+    },
+    {
+      "file_name": "UI-FUUBCA-010P21.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010P21.md",
+      "char_count": 1346
+    },
+    {
+      "file_name": "UI-FUUBCA-010P22.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010P22.md",
+      "char_count": 1652
+    },
+    {
+      "file_name": "UI-FUUBCA-010P23.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010P23.md",
+      "char_count": 780
+    },
+    {
+      "file_name": "UI-FUUBCA-010P26.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010P26.md",
+      "char_count": 1715
+    },
+    {
+      "file_name": "UI-FUUBCA-010P27.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-010P27.md",
+      "char_count": 1408
+    },
+    {
+      "file_name": "UI-FUUBCA-020M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-020M.md",
+      "char_count": 1178
+    },
+    {
+      "file_name": "UI-FUUBCA-030M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-030M.md",
+      "char_count": 1807
+    },
+    {
+      "file_name": "UI-FUUBCA-040M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-040M.md",
+      "char_count": 1424
+    },
+    {
+      "file_name": "UI-FUUBCA-050M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-050M.md",
+      "char_count": 2117
+    },
+    {
+      "file_name": "UI-FUUBCA-060M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-060M.md",
+      "char_count": 1637
+    },
+    {
+      "file_name": "UI-FUUBCA-070M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-070M.md",
+      "char_count": 2187
+    },
+    {
+      "file_name": "UI-FUUBDA-010M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBDA-010M.md",
+      "char_count": 9588
+    },
+    {
+      "file_name": "UI-FUUBDA-010P02.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBDA-010P02.md",
+      "char_count": 1546
+    },
+    {
+      "file_name": "UI-FUUBDA-010P03.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBDA-010P03.md",
+      "char_count": 1107
+    },
+    {
+      "file_name": "UI-FUUBDA-010P04.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBDA-010P04.md",
+      "char_count": 533
+    },
+    {
+      "file_name": "UI-FUUBDA-010P05.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBDA-010P05.md",
+      "char_count": 1223
+    },
+    {
+      "file_name": "UI-FUUBDA-010P06.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBDA-010P06.md",
+      "char_count": 547
+    },
+    {
+      "file_name": "UI-FUUBDA-020M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBDA-020M.md",
+      "char_count": 1128
+    },
+    {
+      "file_name": "UI-FUUBDA-060M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBDA-060M.md",
+      "char_count": 374
+    },
+    {
+      "file_name": "UI-FUUBDA-030M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBDA-030M.md",
+      "char_count": 1245
+    },
+    {
+      "file_name": "UI-FUUBDA-040M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBDA-040M.md",
+      "char_count": 2220
+    },
+    {
+      "file_name": "UI-FUUDEA-010M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUDEA-010M.md",
+      "char_count": 1382
+    },
+    {
+      "file_name": "UI-FUUBEA-010M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBEA-010M.md",
+      "char_count": 4311
+    },
+    {
+      "file_name": "UI-FUUBFA-010M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBFA-010M.md",
+      "char_count": 1492
+    },
+    {
+      "file_name": "UI-FUUBFA-020M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBFA-020M.md",
+      "char_count": 1861
+    },
+    {
+      "file_name": "UI-FUUDAA-010M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUDAA-010M.md",
+      "char_count": 1853
+    },
+    {
+      "file_name": "UI-FUUDAA-020M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUDAA-020M.md",
+      "char_count": 1083
+    },
+    {
+      "file_name": "UI-FUUDAA-050M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUDAA-050M.md",
+      "char_count": 1668
+    },
+    {
+      "file_name": "UI-FUUDBA-010M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUDBA-010M.md",
+      "char_count": 1657
+    },
+    {
+      "file_name": "UI-FUUDBA-020M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUDBA-020M.md",
+      "char_count": 1685
+    },
+    {
+      "file_name": "UI-FUUDCA-010M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUDCA-010M.md",
+      "char_count": 1818
+    },
+    {
+      "file_name": "UI-FUUDDA-010M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUDDA-010M.md",
+      "char_count": 1791
+    },
+    {
+      "file_name": "UI-FUUDDA-020M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUDDA-020M.md",
+      "char_count": 1481
+    },
+    {
+      "file_name": "UI-FUUDDA-030M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUDDA-030M.md",
+      "char_count": 3667
+    },
+    {
+      "file_name": "UI-FUUDDA-030P01.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUDDA-030P01.md",
+      "char_count": 1636
+    },
+    {
+      "file_name": "UI-FUUDDA-040M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUDDA-040M.md",
+      "char_count": 1313
+    },
+    {
+      "file_name": "UI-FUUDDA-050M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUDDA-050M.md",
+      "char_count": 1699
+    },
+    {
+      "file_name": "UI-FUUDDA-060M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUDDA-060M.md",
+      "char_count": 4652
+    },
+    {
+      "file_name": "UI-FUUDDA-070M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUDDA-070M.md",
+      "char_count": 835
+    },
+    {
+      "file_name": "UI-FUUDDA-080M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUDDA-080M.md",
+      "char_count": 1623
+    },
+    {
+      "file_name": "UI-FUUEAA-010M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUEAA-010M.md",
+      "char_count": 1914
+    },
+    {
+      "file_name": "UI-FUUFAA-010M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUFAA-010M.md",
+      "char_count": 1933
+    },
+    {
+      "file_name": "UI-FUUFAA-020M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUFAA-020M.md",
+      "char_count": 1734
+    },
+    {
+      "file_name": "UI-FUUFAA-030M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUFAA-030M.md",
+      "char_count": 2174
+    },
+    {
+      "file_name": "UI-FUUFAA-040M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUFAA-040M.md",
+      "char_count": 1342
+    },
+    {
+      "file_name": "UI-FUUFBA-010M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUFBA-010M.md",
+      "char_count": 1531
+    },
+    {
+      "file_name": "UI-FUUFBA-020M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUFBA-020M.md",
+      "char_count": 3180
+    },
+    {
+      "file_name": "UI-FUUFBA-030M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUFBA-030M.md",
+      "char_count": 1127
+    },
+    {
+      "file_name": "UI-FUUFDA-010M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUFDA-010M.md",
+      "char_count": 2331
+    },
+    {
+      "file_name": "UI-FUUBCA-050P02.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUBCA-050P02.md",
+      "char_count": 766
+    },
+    {
+      "file_name": "UI-FUUFDA-010P01.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUFDA-010P01.md",
+      "char_count": 1061
+    },
+    {
+      "file_name": "UI-FUUFDA-020M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUFDA-020M.md",
+      "char_count": 1281
+    },
+    {
+      "file_name": "UI-FUUFDA-030M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUFDA-030M.md",
+      "char_count": 1687
+    },
+    {
+      "file_name": "UI-FUUFDA-040M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUFDA-040M.md",
+      "char_count": 1464
+    },
+    {
+      "file_name": "UI-FUUFDA-050M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUFDA-050M.md",
+      "char_count": 1369
+    },
+    {
+      "file_name": "UI-FUUFEA-060M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUFEA-060M.md",
+      "char_count": 1821
+    },
+    {
+      "file_name": "UI-FUUFDA-070M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUFDA-070M.md",
+      "char_count": 2791
+    },
+    {
+      "file_name": "UI-FUUFDA-070P01.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUFDA-070P01.md",
+      "char_count": 2608
+    },
+    {
+      "file_name": "UI-FUUFDA-070R01.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUFDA-070R01.md",
+      "char_count": 421
+    },
+    {
+      "file_name": "UI-FUUFDA-070P02.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUFDA-070P02.md",
+      "char_count": 2100
+    },
+    {
+      "file_name": "UI-FUUFDA-070P03.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUFDA-070P03.md",
+      "char_count": 1352
+    },
+    {
+      "file_name": "UI-FUUFDA-080M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUFDA-080M.md",
+      "char_count": 1228
+    },
+    {
+      "file_name": "UI-FUUFDA-090M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUFDA-090M.md",
+      "char_count": 1214
+    },
+    {
+      "file_name": "UI-FUUFDA-100M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUFDA-100M.md",
+      "char_count": 1082
+    },
+    {
+      "file_name": "UI-FUUFDA-110M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUFDA-110M.md",
+      "char_count": 1368
+    },
+    {
+      "file_name": "UI-FUUFDA-120M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUFDA-120M.md",
+      "char_count": 1459
+    },
+    {
+      "file_name": "UI-FUUFDA-130M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUFDA-130M.md",
+      "char_count": 2645
+    },
+    {
+      "file_name": "UI-FUUFDA-140M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUFDA-140M.md",
+      "char_count": 1229
+    },
+    {
+      "file_name": "UI-FUUFDA-140P01.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUFDA-140P01.md",
+      "char_count": 1404
+    },
+    {
+      "file_name": "UI-FUUFDA-150M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUFDA-150M.md",
+      "char_count": 1492
+    },
+    {
+      "file_name": "UI-FUUFDA-160M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUFDA-160M.md",
+      "char_count": 1617
+    },
+    {
+      "file_name": "UI-FUUFEA-010M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUFEA-010M.md",
+      "char_count": 1385
+    },
+    {
+      "file_name": "UI-FUUFFA-010M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUFFA-010M.md",
+      "char_count": 965
+    },
+    {
+      "file_name": "UI-FUUFFA-020M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUFFA-020M.md",
+      "char_count": 1253
+    },
+    {
+      "file_name": "UI-FUUGAA-010M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUGAA-010M.md",
+      "char_count": 2648
+    },
+    {
+      "file_name": "UI-FUUGBA-010M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUGBA-010M.md",
+      "char_count": 4483
+    },
+    {
+      "file_name": "UI-FUUGBA-010P01.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUGBA-010P01.md",
+      "char_count": 1840
+    },
+    {
+      "file_name": "UI-FUUGCA-010M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUGCA-010M.md",
+      "char_count": 2743
+    },
+    {
+      "file_name": "UI-FUUGCA-010P01.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUGCA-010P01.md",
+      "char_count": 1261
+    },
+    {
+      "file_name": "UI-FUUHAA-010M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUHAA-010M.md",
+      "char_count": 1756
+    },
+    {
+      "file_name": "UI-FUUHAA-020M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUHAA-020M.md",
+      "char_count": 3380
+    },
+    {
+      "file_name": "UI-FUUHCA-010M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUHCA-010M.md",
+      "char_count": 1778
+    },
+    {
+      "file_name": "UI-FUUHCA-010P02.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUHCA-010P02.md",
+      "char_count": 2069
+    },
+    {
+      "file_name": "UI-FUUHDA-010M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUHDA-010M.md",
+      "char_count": 1792
+    },
+    {
+      "file_name": "UI-FUUHDA-010P02.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUHDA-010P02.md",
+      "char_count": 2386
+    },
+    {
+      "file_name": "UI-FUUHDA-010P01.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUHDA-010P01.md",
+      "char_count": 1909
+    },
+    {
+      "file_name": "UI-FUUHEA-010M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUHEA-010M.md",
+      "char_count": 1425
+    },
+    {
+      "file_name": "UI-FUUHEA-010P01.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUHEA-010P01.md",
+      "char_count": 1901
+    },
+    {
+      "file_name": "UI-FUUHEA-020M.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUHEA-020M.md",
+      "char_count": 1420
+    },
+    {
+      "file_name": "UI-FUUHEA-020P01.md",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__pattern__azure_openai__none/UI-FUUHEA-020P01.md",
+      "char_count": 1777
+    }
+  ]
+}

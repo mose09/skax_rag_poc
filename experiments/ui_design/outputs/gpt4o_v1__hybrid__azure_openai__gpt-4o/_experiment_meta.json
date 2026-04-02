@@ -1,0 +1,21 @@
+{
+  "experiment_id": "gpt4o_v1__hybrid__azure_openai__gpt-4o",
+  "doc_type": "ui_design",
+  "pattern_label": "gpt4o_v1",
+  "mode": "hybrid",
+  "provider": "azure_openai",
+  "model": "gpt-4o",
+  "created_at": "2026-04-01T20:17:03.221445",
+  "files": [
+    {
+      "file_name": "KONEPS_COT_UI설계서_공통기술(이용자관리)_sample.pptx",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__hybrid__azure_openai__gpt-4o/KONEPS_COT_UI설계서_공통기술(이용자관리)_sample.md",
+      "char_count": 3466
+    },
+    {
+      "file_name": "KONEPS_COT_UI설계서_공통기술(이용자관리)_v0.986.pptx",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__hybrid__azure_openai__gpt-4o/KONEPS_COT_UI설계서_공통기술(이용자관리)_v0.986.md",
+      "char_count": 14273
+    }
+  ]
+}

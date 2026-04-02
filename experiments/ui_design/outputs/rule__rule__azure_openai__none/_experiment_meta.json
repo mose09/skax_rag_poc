@@ -1,0 +1,16 @@
+{
+  "experiment_id": "rule__rule__azure_openai__none",
+  "doc_type": "ui_design",
+  "pattern_label": "rule",
+  "mode": "rule",
+  "provider": "azure_openai",
+  "model": "none",
+  "created_at": "2026-04-01T20:16:41.274537",
+  "files": [
+    {
+      "file_name": "KONEPS_COT_UI설계서_공통기술(이용자관리)_sample.pptx",
+      "output": "experiments/ui_design/outputs/rule__rule__azure_openai__none/KONEPS_COT_UI설계서_공통기술(이용자관리)_sample.md",
+      "char_count": 3841
+    }
+  ]
+}

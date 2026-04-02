@@ -1,0 +1,18 @@
+# 환경
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# 산출물 원본 (용량 큼)
+documents/
+samples/
+
+# 렌더링 이미지 (용량 큼)
+poc2_output/_images/
+poc2_output/images/
+
+# IDE
+.idea/
+.vscode/
+*.swp

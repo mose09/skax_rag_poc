@@ -1,0 +1,16 @@
+{
+  "experiment_id": "gpt4o_v1__llm__azure_openai__gpt-4o",
+  "doc_type": "ui_design",
+  "pattern_label": "gpt4o_v1",
+  "mode": "llm",
+  "provider": "azure_openai",
+  "model": "gpt-4o",
+  "created_at": "2026-04-01T20:16:35.676701",
+  "files": [
+    {
+      "file_name": "KONEPS_COT_UI설계서_공통기술(이용자관리)_sample.pptx",
+      "output": "experiments/ui_design/outputs/gpt4o_v1__llm__azure_openai__gpt-4o/KONEPS_COT_UI설계서_공통기술(이용자관리)_sample.md",
+      "char_count": 2738
+    }
+  ]
+}
